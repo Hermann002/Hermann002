@@ -9,7 +9,7 @@
 
 ## 🌟 À propos de moi
 
-Je suis un passionné de **data engineering**, **data science**, et **intelligence artificielle**. Actuellement Lead Data Engineer chez **DIGIPLUS Consulting** à Douala, Cameroun, je travaille sur des projets de collecte, transformation et visualisation de données pour aider les entreprises à tirer parti de leurs données.
+Je suis un passionné de **software and data engineering**, **data science**, et **intelligence artificielle**. Actuellement CTO chez **DIGIPLUS Consulting** à Douala, Cameroun, je travaille sur des projets Variés allant du developpement backend à l'agentic AI.
 
 ---
 
