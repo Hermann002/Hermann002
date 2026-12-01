@@ -9,7 +9,7 @@
 
 ## 🌟 À propos de moi
 
-Je suis un passionné de **software and data engineering**, **data science**, et **intelligence artificielle**. Actuellement CTO chez **DIGIPLUS Consulting** à Douala, Cameroun, je travaille sur des projets Variés allant du developpement backend à l'agentic AI.
+Je suis un passionné de **software and data engineering**, **data science**, et **intelligence artificielle**.
 
 ---
 
